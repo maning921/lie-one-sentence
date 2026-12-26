@@ -1,5 +1,9 @@
 # Lie One Sentence
 
+[![make.fun · u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/maning921/lie-one-sentence/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/leaderboard)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba/maning921/lie-one-sentence/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba)
+
 Entry for the make.fun competition "One Sentence: The Lie You Tell Yourself Every Morning".
 
 ## The entry
@@ -30,3 +34,7 @@ The output goes to `/output/entry.txt`. Set `MAKEFUN_OUTPUT_DIR` to write somewh
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/lie-test2 python3 -P -s main.py
 ```
+
+## Bounty
+
+https://make.fun/bounty/u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba
